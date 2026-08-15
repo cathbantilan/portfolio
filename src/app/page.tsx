@@ -169,9 +169,7 @@ export default function Home() {
                   Microsoft Power BI Data Analyst Professional Certificate (In
                   Progress)
                 </li>
-                <li>
-                  Google Data Analytics Professional Certificate (In Progress)
-                </li>
+                <li>Google Data Analytics Professional Certificate (2026)</li>
                 <li>Data Analysis Using Excel - Rice University (2025)</li>
                 <li>
                   Intro. to Data Analysis Using Excel- Rice University (2025)
