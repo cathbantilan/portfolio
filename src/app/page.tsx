@@ -68,21 +68,29 @@ export default function Home() {
             </p>
 
             <div className="mt-4 flex flex-wrap gap-3">
-              <button className="rounded-md bg-[#07122f] px-4 py-2 text-sm text-white hover:opacity-90">
+              <a
+                href="https://calendar.google.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-md bg-[#07122f] px-4 py-2 text-sm text-white hover:opacity-90"
+              >
                 📅 Schedule a Call →
-              </button>
+              </a>
 
-              <button
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=cathbantilan@gmail.com"
+                target="_blank"
                 className={`rounded-md border px-4 py-2 text-sm ${secondaryBtn}`}
               >
                 ✉ Send Email
-              </button>
+              </a>
 
-              <button
+              <a
+                href="#"
                 className={`rounded-md border px-4 py-2 text-sm ${secondaryBtn}`}
               >
                 📖 Read my blog →
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -194,6 +202,9 @@ export default function Home() {
                 Projects
               </h2>
               <ul className={`mt-2 list-disc pl-5 text-sm ${textSoft}`}>
+                <li>
+                  Interactive Supermarket Sales Analysis Case Study & Dashboard
+                </li>
                 <li>Interactive Sales Performance Dashboard</li>
                 <li>CareLink: Patient Management UI/UX</li>
                 <li>Farm2Home: Agri-Tech E-Commerce Landing Page</li>
@@ -253,7 +264,7 @@ export default function Home() {
               </div>
 
               {/* PROJECT 2 */}
-              <div className="flip-card h-40 w-40 min-w-[160px]">
+              <div className="flip-card h-40 w-40 min-w-[168px]">
                 <div className="flip-card-inner">
                   <div className="flip-card-front overflow-hidden rounded-xl bg-gray-200 shadow-sm">
                     <img
@@ -281,7 +292,7 @@ export default function Home() {
               </div>
 
               {/* PROJECT 3 */}
-              <div className="flip-card h-40 w-40 min-w-[160px]">
+              <div className="flip-card h-40 w-40 min-w-[142px]">
                 <div className="flip-card-inner">
                   <div className="flip-card-front overflow-hidden rounded-xl bg-gray-200 shadow-sm">
                     <img
@@ -293,11 +304,13 @@ export default function Home() {
 
                   <div className="flip-card-back relative rounded-xl bg-[#07122f] p-3 text-white shadow-sm">
                     <h3 className="mb-2 text-sm font-bold">
-                      Sales Performance Dashboard
+                      Supermarket Sales Analysis Dashboard
                     </h3>
-                    <p className="mb-3 text-xs leading-5">Using Power BI</p>
+                    <p className="mb-3 text-xs leading-5">
+                      Visualization Using Power BI
+                    </p>
                     <a
-                      href="https://drive.google.com/file/d/1sB9PBtwx3qe10WGFOJd4_x7nob3pCxP7/view?usp=sharing"
+                      href="https://github.com/cathbantilan/Supermarket-Sales-Analysis"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="absolute bottom-3 right-3 flex h-7 w-7 items-center justify-center rounded-full bg-white text-[#07122f] transition hover:scale-110"
@@ -320,12 +333,14 @@ export default function Home() {
                   </div>
 
                   <div className="flip-card-back relative rounded-xl bg-[#07122f] p-3 text-white shadow-sm">
-                    <h3 className="mb-2 text-sm font-bold">In Progress</h3>
+                    <h3 className="mb-2 text-sm font-bold">
+                      Sales Performance Dashboard
+                    </h3>
                     <p className="mb-3 text-xs leading-5">
-                      Your project description here.
+                      Visualization Using Power BI
                     </p>
                     <a
-                      href="#"
+                      href="https://drive.google.com/file/d/1sB9PBtwx3qe10WGFOJd4_x7nob3pCxP7/view?usp=sharing"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="absolute bottom-3 right-3 flex h-7 w-7 items-center justify-center rounded-full bg-white text-[#07122f] transition hover:scale-110"
